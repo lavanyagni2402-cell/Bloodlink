@@ -151,7 +151,6 @@ To reset to fresh demo data: `python manage.py seed --reset`
 ├── scripts/                MySQL Connector + JSON scripts
 ├── sql/                    Database setup and CRUD examples
 ├── data/                   JSON demo data
-└── CODE_GUIDE.md           File-by-file explanation of the code
 ```
 
 ## API
